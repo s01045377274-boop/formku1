@@ -40,3 +40,18 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+import Script from "next/script";
+
+export default function RootLayout({ children }) {
+  return (
+    <html lang="en">
+      <body>
+
+        {children}
+
+        <Script src="/i18n.js" strategy="afterInteractive" />
+
+      </body>
+    </html>
+  );
+}
